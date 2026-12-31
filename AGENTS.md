@@ -22,3 +22,7 @@ It combines a Next.js frontend with integration work around calendars, weather, 
 - treat debug artifacts and ad-hoc investigation outputs as non-source material
 - update docs when integration behavior or governance rules change
 - keep `develop` as the integration branch and `main` as the promotion branch
+
+## FAF · Claude Code und Codex
+
+Für Änderungen im Team gilt [der FAF-Ablauf](FAF-REVIEW.md). Vor der Umsetzung Ziel, Basisrevision, erlaubte Dateien und Abnahme festhalten. Ein Werkzeug implementiert, das andere prüft unabhängig den tatsächlichen Diff und den relevanten Quelltext. Tests und Review an denselben sauberen Commit binden. Fehlender Zugriff, Fehler oder Änderungen danach sperren die Übergabe bis zur erneuten Prüfung. Integration und Veröffentlichung bleiben beim Menschen. Engere Projektregeln gelten weiterhin.
